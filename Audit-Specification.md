@@ -1,0 +1,94 @@
+# Privileged User Access Audit Specification
+An audit specification is a pre-defined policy of events to be collected by the audit.
+---
+### Privileged User Access Audit Policy
+The policy for Privileged User Access is grouped into two specific functions, those events at a server level and at a database level.
+
+
+
+
+Event
+Server
+Database
+APPLICATION_ROLE_CHANGE_PASSWORD_GROUP
+
+X
+AUDIT_CHANGE_GROUP
+X
+X
+DATABASE_CHANGE_GROUP
+
+X
+DATABASE_OBJECT_OWNERSHIP_CHANGE_GROUP
+
+X
+DATABASE_OBJECT_PERMISSION_CHANGE_GROUP
+
+X
+DATABASE_OWNERSHIP_CHANGE_GROUP
+
+X
+DATABASE_PERMISSION_CHANGE_GROUP
+
+X
+DATABASE_PRINCIPAL_CHANGE_GROUP
+
+X
+DATABASE_ROLE_MEMBER_CHANGE_GROUP
+
+X
+LOGIN_CHANGE_PASSWORD_GROUP
+X
+
+SCHEMA_OBJECT_ACCESS_GROUP
+
+X
+SCHEMA_OBJECT_OWNERSHIP_CHANGE_GROUP
+
+X
+SCHEMA_OBJECT_PERMISSION_CHANGE_GROUP
+
+X
+SERVER_OBJECT_OWNERSHIP_CHANGE_GROUP
+X
+
+SERVER_OBJECT_PERMISSION_CHANGE_GROUP
+X
+
+SERVER_PERMISSION_CHANGE_GROUP
+X
+
+SERVER_PRINCIPAL_CHANGE_GROUP
+X
+
+SERVER_ROLE_MEMBER_CHANGE_GROUP
+X
+
+USER_CHANGE_PASSWORD_GROUP
+
+X
+References:
+Server-Level Audit Action Groups
+Database-Level Audit Action Groups
+Who has been consulted:
+Contributors
+
+
+
+Name
+Area
+Signoff Date
+
+
+
+
+
+
+
+
+
+
+
+
+
+
