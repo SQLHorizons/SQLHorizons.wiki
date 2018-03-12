@@ -1,4 +1,4 @@
-d
+The following configuration control creates the '_server privileged user access audit_' during the SQL installation:
 
 
 ```powershell
