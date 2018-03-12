@@ -37,10 +37,13 @@ if(!($SQLsrv.Audits.Item($Audit))){
     $spc.AuditName = $adt.Name
 
     ## Set audit events.
-    $events  = "AuditChangeGroup","LoginChangePasswordGroup"
-    $events += "ServerObjectOwnershipChangeGroup","ServerObjectPermissionChangeGroup"
-    $events += "ServerPermissionChangeGroup","ServerPrincipalChangeGroup"
-    $events += "ServerRoleMemberChangeGroup"
+    $events  = "AuditChangeGroup","ApplicationRoleChangePasswordGroup"
+	$events += "DatabaseChangeGroup","DatabaseObjectOwnershipChangeGroup"
+	$events += "DatabaseObjectPermissionChangeGroup","DatabaseOwnershipChangeGroup"
+	$events += "DatabasePermissionChangeGroup","DatabasePrincipalChangeGroup"
+	$events += "DatabaseRoleMemberChangeGroup","SchemaObjectAccessGroup"
+	$events += "SchemaObjectOwnershipChangeGroup","SchemaObjectPermissionChangeGroup"
+	$events += "UserChangePasswordGroup"
 
     foreach($asd in $events){
         $act = New-Object Microsoft.SqlServer.Management.Smo.AuditSpecificationDetail($asd)
